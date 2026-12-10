@@ -1,0 +1,14 @@
+{
+  "backend": "ollama",
+  "baseUrl": "http://127.0.0.1:11434",
+  "model": "qwen3.5:35b-a3b",
+  "contextLength": 32768,
+  "keepAlive": "15m",
+  "temperature": 0.2,
+  "maxTokens": 16384,
+  "timeoutMs": 300000,
+  "maxSteps": 16,
+  "reasoning": true,
+  "modelLaunchCommand": "",
+  "notes": "Edit any field manually and save. local-worker reloads this file automatically on every call."
+}

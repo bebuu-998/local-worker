@@ -1,0 +1,36 @@
+{
+  "name": "local-worker",
+  "version": "1.0.0",
+  "description": "Zero-dependency local MCP coding worker (Ollama & llama.cpp) + two companion AI agent skills (worker-setup & worker-agent) to save frontier model quota.",
+  "type": "module",
+  "main": "server.mjs",
+  "bin": {
+    "local-worker": "./server.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "health": "node server.mjs --health"
+  },
+  "keywords": [
+    "mcp",
+    "agent-skills",
+    "local-llm",
+    "ollama",
+    "llama-cpp",
+    "qwen",
+    "subagent",
+    "claude-code",
+    "antigravity",
+    "cursor",
+    "codex"
+  ],
+  "author": "bebuu",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bebuu-998/local-worker.git"
+  }
+}

@@ -1,0 +1,8 @@
+node_modules/
+.env
+worker.config.json
+models/
+*.gguf
+*.log
+.DS_Store
+Thumbs.db
